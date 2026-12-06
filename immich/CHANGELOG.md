@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.5] - 2026-12-06
+
+### Changed
+
+- Rebuilt against updated upstream NoML image (sha256:144ed589328e16fd327221fc569fab53f100109f213ece2ac1c40f1f9d3d0c8c).
+
+
 ## [0.1.4] - 2026-12-04
 
 ### Changed
