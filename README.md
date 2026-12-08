@@ -20,7 +20,6 @@ A collection of apps that I use for Home Assistant
 - [Cturra Ntp](./cturra-ntp/README.md)
 - [Immich](./immich/README.md)
 - [Nginx Proxy Manager](./nginx-proxy-manager/README.md)
-- [Unifi OS Server](./unifi-os-server/README.md)
 
 ## License
 
