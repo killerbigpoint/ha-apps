@@ -4,6 +4,16 @@ All notable changes to the Nginx Proxy Manager app will be documented here.
 
 ---
 
+## [1.0.3] - 2026-12-14
+
+### ⚠️ SECURITY ADVISORY
+
+### Changed
+
+- Updated to v2026-12-09-r2 to fix several security vulnerabilities
+
+---
+
 ## [1.0.2] - 2026-11-20
 
 ### ⚠️ SECURITY ADVISORY
