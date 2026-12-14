@@ -2,7 +2,7 @@
 # BUILD_FROM is declared to satisfy HA's build tooling but not used —
 # we want the full NPM image, not the minimal HA base.
 ARG BUILD_FROM
-FROM zoeyvid/npmplus:2026-11-18-r1
+FROM zoeyvid/npmplus:2026-12-09-r2
 
 # Enable Cloudflare trusted IP ranges
 ENV TRUST_CLOUDFLARE=true
