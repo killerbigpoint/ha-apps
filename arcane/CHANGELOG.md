@@ -4,6 +4,14 @@ All notable changes to the Arcane app will be documented here.
 
 ---
 
+## [1.2.1] - 2026-12-19
+
+### Changed
+
+- Updated to v3.4.1
+
+---
+
 ## [1.2.0] - 2026-12-18
 
 ### Changed
